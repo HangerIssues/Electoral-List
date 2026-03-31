@@ -1,0 +1,14 @@
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\bin\Debug\net10.0\ElectoralList.exe
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\bin\Debug\net10.0\ElectoralList.deps.json
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\bin\Debug\net10.0\ElectoralList.runtimeconfig.json
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\bin\Debug\net10.0\ElectoralList.dll
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\bin\Debug\net10.0\ElectoralList.pdb
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.AssemblyInfoInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.AssemblyInfo.cs
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.csproj.CoreCompileInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.dll
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\refint\ElectoralList.dll
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.pdb
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ElectoralList.genruntimeconfig.cache
+C:\Users\jakes\Projects\CsharpProjects\ElectoralList\obj\Debug\net10.0\ref\ElectoralList.dll
